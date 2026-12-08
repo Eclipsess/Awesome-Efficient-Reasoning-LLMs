@@ -293,6 +293,7 @@ Below is a taxonomy graph summarizing the current landscape of efficient reasoni
 * Revisiting Model Interpolation for Efficient Reasoning. [[Paper]](https://arxiv.org/pdf/2510.10977) ![](https://img.shields.io/badge/pdf-2025.10-red)
 * Do LLMs Really Need 10+ Thoughts for "Find the Time 1000 Days Later"? Towards Structural Understanding of LLM Overthinking [[Paper]](https://arxiv.org/abs/2510.07880) ![](https://img.shields.io/badge/pdf-2025.10-red)
 * Sponge Tool Attack: Stealthy Denial-of-Efficiency against Tool-Augmented Agentic Reasoning [[Paper]](https://arxiv.org/abs/2601.17566) ![](https://img.shields.io/badge/pdf-2026.01-red)
+* Probe with Participation Trophies: Random-Reward RL as a Probe of LLM Capability [[Paper]](https://arxiv.org/pdf/2610.01066) ![](https://img.shields.io/badge/pdf-2026.10-red)
 
 
 
