@@ -158,6 +158,7 @@ Below is a taxonomy graph summarizing the current landscape of efficient reasoni
 * Overclocking LLM Reasoning: Monitoring and Controlling Thinking Path Lengths in LLMs [[Paper]](https://arxiv.org/pdf/2506.07240) ![](https://img.shields.io/badge/pdf-2025.06-red)
 * Controlling Thinking Speed in Reasoning Models. [[Paper]](https://arxiv.org/pdf/2507.03704) ![](https://img.shields.io/badge/pdf-2025.07-red)
 * Rethinking LLM Reasoning: From Explicit Trajectories to Latent Representations [[Paper]](https://proceedings.iclr.cc/paper_files/paper/2026/file/cc56ae4929d792351a66c39aafb4a34d-Paper-Conference.pdf) [[Code]](https://github.com/MobiusDai/LRT) ![](https://img.shields.io/badge/ICLR-2026-blue)
+* LEV: Thinking Fast and Deep with Looped Decision Models [[Paper]](https://arxiv.org/pdf/2610.20951) [[Code]](https://github.com/OpenLAIR/lev) ![](https://img.shields.io/badge/pdf-2026.10-red)
 
 ## Section IV: Dynamic Reasoning Paradigm during Inference
 
